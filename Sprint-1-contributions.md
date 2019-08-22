@@ -1,7 +1,7 @@
 * Yannick
     * Presentation and report of agile methodologies, meeting times
 * Alexander
-    * Presentation 
+    * Presentation and Trello Board Setup
 * Charlie
     * Presentation 
 * Dong He
