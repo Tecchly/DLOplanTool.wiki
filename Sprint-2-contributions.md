@@ -1,11 +1,10 @@
 * Yannick
-
-Activity diagram for saving, updating files
+    * Activity diagram for saving, updating files
 * Alexander
 
 
 * Charlie
-
+    * wire-framing and low-fidelity prototyping
 
 * Dong He
 
