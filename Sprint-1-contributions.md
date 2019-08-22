@@ -10,4 +10,4 @@
 * Josh Rosairo
 * Kunal Bhatia
 * William Ning
- * Project Plan contribution
+    * Project Plan contribution
