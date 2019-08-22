@@ -2,7 +2,7 @@
     * Activity diagram for saving, updating files
     * Presentation
 * Alexander
-    * Authentication and Routing updtes
+    * Authentication and Routing
 
 * Charlie
     * wire-framing and low-fidelity prototyping
