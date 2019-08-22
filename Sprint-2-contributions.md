@@ -14,6 +14,7 @@
 
 
 * Huizhou Zhan
+  
 
 
 * Josh Rosairo
@@ -23,5 +24,5 @@
 
 
 * William Ning
-
+  * wire-framing and low-fi prototypes
 
