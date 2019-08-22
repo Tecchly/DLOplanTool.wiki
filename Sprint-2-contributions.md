@@ -14,13 +14,16 @@
 
 
 * Huizhou Zhan
+  * Activity Diagram 
   
 
 
 * Josh Rosairo
+  *Sequence Diagrams
 
 
 * Kunal Bhatia
+  * Google Authentication
 
 
 * William Ning
