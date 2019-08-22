@@ -1,0 +1,12 @@
+* Yannick
+    * Presentation and report of agile methodologies, meeting times
+* Alexander
+    * Presentation 
+* Charlie
+    * Presentation 
+* Dong He
+* Gen Li
+* Huizhou Zhan
+* Josh Rosairo
+* Kunal Bhatia
+* William Ning
