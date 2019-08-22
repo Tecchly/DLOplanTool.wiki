@@ -19,7 +19,7 @@
 
 
 * Josh Rosairo
-  *Sequence Diagrams
+  * Sequence Diagrams
 
 
 * Kunal Bhatia
