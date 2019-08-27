@@ -8,6 +8,7 @@
 * Gen Li
 * Huizhou Zhan
 * Josh Rosairo
+    * Project Plan sprint backlog
 * Kunal Bhatia
 * William Ning
     * Project Plan contribution and Github Repo Setup
