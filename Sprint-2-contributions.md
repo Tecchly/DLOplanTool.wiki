@@ -14,7 +14,7 @@
 
 
 * Huizhou Zhan
-  * Activity Diagram 
+  * Activity Diagrams for main flow, creating new project, personalization
   
 
 
