@@ -5,6 +5,7 @@
 * Charlie
     * Presentation 
 * Dong He
+    * Trello product backlog contribution
 * Gen Li
 * Huizhou Zhan
     * Trello product backlog contribution
