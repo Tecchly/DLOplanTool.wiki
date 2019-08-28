@@ -8,7 +8,7 @@
     * wire-framing and low-fidelity prototyping
 
 * Dong He
-
+    * Collect activity diagrams and make sildes
 
 * Gen Li
 
