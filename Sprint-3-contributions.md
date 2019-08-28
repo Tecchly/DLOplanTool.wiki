@@ -1,6 +1,5 @@
 * Yannick
-
-Home screen
+    * Home screen
 
 * Alexander
 
