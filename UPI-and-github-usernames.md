@@ -1,10 +1,10 @@
-Format: Name: UPI - github username
+Format: Full name: UPI - github username
 
-* Yannick: yrin453 - yrin453
+* Yannick Ring: yrin453 - yrin453
 
-* Alexander: amae825 - x
+* Alexander Maehl: amae825 - x
 
-* Charlie: cril464 - x
+* Charlie Rillstone: cril464 - x
 
 * Dong He: dhe007 - x
 
@@ -14,6 +14,6 @@ Format: Name: UPI - github username
 
 * Josh Rosairo: jtha772 - x
 
-* Kunal Bhatia:kbha192 - x
+* Kunal Bhatia: kbha192 - x
 
 * William Ning: wnin203 - x
