@@ -7,6 +7,7 @@
 * Dong He
 * Gen Li
 * Huizhou Zhan
+    * Trello product backlog contribution
 * Josh Rosairo
     * Project Plan sprint backlog contribution
 * Kunal Bhatia
