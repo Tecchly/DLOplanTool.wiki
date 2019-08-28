@@ -1,29 +1,19 @@
-Format UPI: github username
+Format: Name: UPI - github username
 
-* Yannick
-yrin453: yrin453
+* Yannick: yrin453 - yrin453
 
-* Alexander
+* Alexander: amae825 - x
 
-amae825:
+* Charlie: cril464 - x
 
-* Charlie
-cril464:
+* Dong He: dhe007 - x
 
-* Dong He  
-dhe007:
+* Gen Li: gli030 - x
 
-* Gen Li  
-gli030:
+* Huizhou Zhan: hzha504 - x
 
-* Huizhou Zhan  
-hzha504:
+* Josh Rosairo: jtha772 - x
 
-* Josh Rosairo  
-jtha772: 
+* Kunal Bhatia:kbha192 - x
 
-* Kunal Bhatia
-kbha192:
-
-* William Ning
-wnin203:
+* William Ning: wnin203 - x
