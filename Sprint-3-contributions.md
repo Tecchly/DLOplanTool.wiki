@@ -10,6 +10,7 @@
 * Gen Li
 
 * Huizhou Zhan
+    * Firestore database access component
 
 * Josh Rosairo
 
