@@ -6,7 +6,7 @@
     * Planning
         * x
     * Review
-        * x
+        * N/A
     * Retrospective
         * N/A
     * Changes made on previous retrospective
