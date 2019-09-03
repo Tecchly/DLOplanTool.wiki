@@ -1,5 +1,5 @@
 
-** Note: this sprint occurred over the holidays and weekly meetings with PO continued as normal. There were three meetings total. 
+** Note: this sprint is 3 weeks long and occurred over the holidays. Weekly meetings with PO continued as normal. 
 
 * Scrum master
     * x
