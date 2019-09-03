@@ -4,6 +4,7 @@
     * Scrum master
         * Alexander
     * Planning
+        * Sprint goal: Project plan deliverable
         * x
     * Review
         * N/A
