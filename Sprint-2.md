@@ -1,7 +1,7 @@
 * Scrum master
     * x
 
-* Sprint 2: 27.8, 14:00-15:00, 201N-807
+* Sprint 2: 20.8, 14:00-15:00, 201N-807
     * Attendees
         * Alexander, Huizhou, Dong, William, Yannick, Charlie
 
