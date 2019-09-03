@@ -1,41 +1,45 @@
+
+
+
 * Scrum master
     * x
 
-* Sprint 1: date, time, place
+* Sprint 3: 20.8, 14:00-15:00, 201N-807
     * Attendees
-        * x
+        * Charlie, Alexander, William, Gen, Dong, Yannick, Kanal, Josh
 
     * Planning
-        * x
+        * New tickets added as sprint is longer due to holidays
+        *
     * Review
         * x
     * Retrospective
-        * x
+        * 
     * Changes made on previous retrospective
+        * More detailed standup discussion
 
 
 
+* Contributions
+    * Yannick
+        * Home screen
+        * Wiki notes
 
+    * Alexander
+    
+    * Charlie
 
-* Yannick
-    * Home screen
+    * Dong He
 
-* Alexander
+    * Gen Li
 
-* Charlie
+    * Huizhou Zhan
+        * Firestore database access component
 
-* Dong He
+    * Josh Rosairo
 
-* Gen Li
+    * Kunal Bhatia
 
-* Huizhou Zhan
-    * Firestore database access component
-
-* Josh Rosairo
-
-* Kunal Bhatia
-
-* William Ning
-   * Implementation of New Project Screen
+    * William Ning
+       * Implementation of New Project Screen
  
-
