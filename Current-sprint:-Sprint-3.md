@@ -35,7 +35,7 @@ amplification / signal cues -> options for keywords
 
 
 
-## * Contributions
+### Contributions
     * Yannick
         * Home screen
         * Wiki notes
