@@ -14,7 +14,8 @@
     * Changes made on previous retrospective
         * x
 
-* Yannick
+* Contributions
+    * Yannick
     * Activity diagram for saving, updating files
     * Presentation
 * Alexander
