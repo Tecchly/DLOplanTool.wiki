@@ -4,9 +4,9 @@
 * Scrum master
     * x
 
-* Sprint 3: 20.8, 14:00-15:00, 201N-807
+* Sprint 3: 27.8, 3.9, 14:00-15:00, 201N-807
     * Attendees
-        * Charlie, Alexander, William, Gen, Dong, Yannick, Kanal, Josh
+        * Charlie, Alexander, William, Gen, Dong, Yannick, Kanal, Josh, Huizhou
 
     * Planning
         * New tickets added as sprint is longer due to holidays
