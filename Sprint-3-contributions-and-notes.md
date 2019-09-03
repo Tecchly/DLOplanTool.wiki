@@ -14,7 +14,7 @@
     * Review
         * x
     * Retrospective
-        * 
+        * x
     * Changes made on previous retrospective
         * More detailed standup discussion
 
