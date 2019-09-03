@@ -1,35 +1,35 @@
 * Scrum master
     * Alexander
 
-* Sprint 1: date, time, place
+* Sprint 1: 14.8, 14:00-15:00, 201N-807
     * Attendees
-        * x
+        * Charlie, Alexander, William, Gen, Dong, Huizhou, Yannick, Kunal
     * Planning
         * x
     * Review
         * x
     * Retrospective
-        * x
+        * N/A
     * Changes made on previous retrospective
         * N/A
 
 
 
 
-
-* Yannick
-    * Presentation and report of agile methodologies, meeting times
-* Alexander
-    * Presentation and Trello Board Setup
-* Charlie
-    * Presentation 
-* Dong He
-    * Trello product backlog contribution
-* Gen Li
-* Huizhou Zhan
-    * Trello product backlog contribution
-* Josh Rosairo
-    * Project Plan sprint backlog contribution
-* Kunal Bhatia
-* William Ning
+* Contributions
+    * Yannick
+        * Presentation and report of agile methodologies, meeting times
+    * Alexander
+        * Presentation and Trello Board Setup
+    * Charlie
+        * Presentation 
+    * Dong He
+        * Trello product backlog contribution
+    * Gen Li
+    * Huizhou Zhan
+        * Trello product backlog contribution
+    * Josh Rosairo
+        * Project Plan sprint backlog contribution
+    * Kunal Bhatia
+    * William Ning
     * Project Plan contribution and Github Repo Setup
