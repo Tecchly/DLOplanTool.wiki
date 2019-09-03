@@ -1,3 +1,7 @@
+* Scrum master
+    * Alexander
+
+
 * Yannick
     * Presentation and report of agile methodologies, meeting times
 * Alexander
