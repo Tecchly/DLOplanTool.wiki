@@ -1,3 +1,6 @@
+* Scrum master
+    * x
+
 * Yannick
     * Home screen
 
