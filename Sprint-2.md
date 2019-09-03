@@ -5,6 +5,7 @@
     * Scrum master
         * x
     * Planning
+        * Sprint goal: Design documents deliverable, wireframes approved by PO
         * x
     * Review
         * Amount of work skewed towards days before deliverable is due
