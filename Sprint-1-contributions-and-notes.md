@@ -32,4 +32,4 @@
         * Project Plan sprint backlog contribution
     * Kunal Bhatia
     * William Ning
-    * Project Plan contribution and Github Repo Setup
+        * Project Plan contribution and Github Repo Setup
