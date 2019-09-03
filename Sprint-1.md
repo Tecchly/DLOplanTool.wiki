@@ -1,7 +1,7 @@
 * Scrum master
     * Alexander
 
-* Sprint 1: 14.8, 14:00-15:00, 201N-807
+### Sprint 1: 14.8, 14:00-15:00, 201N-807
     * Attendees
         * Charlie, Alexander, William, Gen, Dong, Huizhou, Yannick, Kunal
     * Planning
@@ -16,7 +16,7 @@
 
 
 
-* Contributions
+### Contributions
     * Yannick
         * Presentation and report of agile methodologies, meeting times
     * Alexander
