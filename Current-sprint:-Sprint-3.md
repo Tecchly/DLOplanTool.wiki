@@ -8,6 +8,7 @@
     * Scrum master
         * x
     * Planning
+        * Sprint goal: Project creation done, feedback done
         * New tickets added as sprint is longer due to holidays
         * 
     * Review
