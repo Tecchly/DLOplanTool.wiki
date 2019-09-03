@@ -3,8 +3,8 @@
 
 
 ### Sprint 3: 27.8, 3.9, 14:00-15:00, 201N-807
-    * Attendees
-        * Charlie, Alexander, William, Gen, Dong, Yannick, Kunal, Josh, Huizhou
+    - Attendees
+        - Charlie, Alexander, William, Gen, Dong, Yannick, Kunal, Josh, Huizhou
     * Scrum master
         * x
     * Planning
