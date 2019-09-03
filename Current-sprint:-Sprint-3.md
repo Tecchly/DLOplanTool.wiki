@@ -3,10 +3,10 @@
 
 
 ### Sprint 3: 27.8, 3.9, 14:00-15:00, 201N-807
-    * * Attendees
-*         * Charlie, Alexander, William, Gen, Dong, Yannick, Kunal, Josh, Huizhou
-*     * Scrum master
-*         * x
+    * Attendees
+        * Charlie, Alexander, William, Gen, Dong, Yannick, Kunal, Josh, Huizhou
+    * Scrum master
+        * x
     * Planning
         * New tickets added as sprint is longer due to holidays
         * Testing structure to be added
