@@ -1,6 +1,21 @@
 * Scrum master
     * Alexander
 
+* Sprint 1: date, time, place
+    * Attendees
+        * x
+    * Planning
+        * x
+    * Review
+        * x
+    * Retrospective
+        * x
+    * Changes made on previous retrospective
+        * N/A
+
+
+
+
 
 * Yannick
     * Presentation and report of agile methodologies, meeting times
