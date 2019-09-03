@@ -1,3 +1,6 @@
+* Scrum master
+    * x
+
 * Yannick
     * Activity diagram for saving, updating files
     * Presentation
@@ -28,4 +31,3 @@
 
 * William Ning
   * wire-framing and low-fi prototypes
-
