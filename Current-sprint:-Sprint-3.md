@@ -9,21 +9,22 @@
         * x
     * Planning
         * New tickets added as sprint is longer due to holidays
-        * Testing structure to be added
         * 
     * Review
+        * Breaking down of larger tickets so that more individual tickets exist
+        * Testing structure to be added
         * 
     * Retrospective
         * Need defined scrum ceremonies
         * Rehearsal / catch-up of product description due to meeting absences
+        * Too many people per ticket result in low progress, no leadership of ticket
     * Changes made on previous retrospective
         * More detailed standup discussion
-        * 
+        * More individual tickets added so aid independent working
 
 * Unsorted notes:
 
 
-- too many people per ticket -> not as much progress, individual tickets needed, more independent working
 
 - set goals for next deliverable
 
