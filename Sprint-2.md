@@ -1,10 +1,9 @@
-* Scrum master
-    * x
 
-* Sprint 2: 20.8, 14:00-15:00, 201N-807
+### Sprint 2: 20.8, 14:00-15:00, 201N-807
     * Attendees
         * Alexander, Huizhou, Dong, William, Yannick, Charlie
-
+    * Scrum master
+        * x
     * Planning
         * x
     * Review
@@ -14,7 +13,7 @@
     * Changes made on previous retrospective
         * x
 
-* Contributions
+### Contributions
     * Yannick
         * Activity diagram for saving, updating files
         * Presentation
