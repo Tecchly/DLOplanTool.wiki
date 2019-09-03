@@ -7,11 +7,11 @@
     * Planning
         * x
     * Review
-        * x
+        * Amount of work skewed towards days before deliverable is due
     * Retrospective
-        * x
+        * 
     * Changes made on previous retrospective
-        * x
+        * N/A
 
 ### Contributions
     * Yannick
