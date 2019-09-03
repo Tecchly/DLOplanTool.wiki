@@ -17,12 +17,14 @@
     * Retrospective
         * Need defined scrum ceremonies
         * Rehearsal / catch-up of product description due to meeting absences
-        * Too many people per ticket result in low progress, no leadership of ticket / separation of work
+        * Too many people per ticket result in low progress, no leadership of ticket
+ / separation of work
     * Changes made on previous retrospective
         * Ticket assignment to team improved
         * Presenter rotation set up
         * Documents put on team drive or github
-        * Team communication improved with group calls to discuss and clarify sprint planning, review, retrospective
+        * Team communication improved with group calls to discuss and clarify
+ sprint planning, review, retrospective
         * More detailed standup discussion
         * More individual tickets added so aid independent working
 
