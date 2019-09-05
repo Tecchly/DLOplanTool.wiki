@@ -26,7 +26,7 @@
     * Alexander
         * Authentication and Routing
     * Charlie
-        * wire-framing and low-fidelity prototyping
+        * wire-framing, low-fidelity prototyping, DLO Home screen & login screen skeleton
     * Dong He
         * Collect activity diagrams and make sildes
     * Gen Li
