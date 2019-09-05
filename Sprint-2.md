@@ -12,10 +12,17 @@
         * Need to pre-define who is presenting
         * identify who is sharing the responsibility of scrum master each week with Alexander
     * Retrospective
-        * Trello tickets are picked up late into sprint leads to a scramble a day before deliverable due
+        **Start**
         * Rotation of people presenting needs to be set up so that everyone gets a turn
         * All group documents to be put on team drive so all can access and edit documents
         * Making sure that what each person does during sprint is communicated to all on slack
+        **Stop**
+        * Trello tickets are picked up late into sprint leads to a scramble a day before deliverable due
+        * Active communication in group only near deadline
+        **Continue**
+        * Trello ticket number to branch name - helps with organisation and VC
+    
+
     * Changes made on previous retrospective
         * N/A
 
