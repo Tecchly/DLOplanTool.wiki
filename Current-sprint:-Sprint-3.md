@@ -41,6 +41,24 @@ discussion: ideas map circle issues, clarification on concept.
 need concrete example for demo and testing
 amplification / signal cues -> options for keywords
 
+- project view
+	preview of project
+
+- Mindmap block
+	
+- Database cleaning / test setup
+
+- Tickets / user stories
+
+
+
+
+
+
+
+
+
+
 
 
 ### Contributions
