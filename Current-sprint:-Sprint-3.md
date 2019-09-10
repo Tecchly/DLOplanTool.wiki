@@ -2,7 +2,7 @@
 ** Note: this sprint is 3 weeks long and occurred over the holidays. Weekly meetings with PO continued as normal. 
 
 
-### Sprint 3: 27.8, 3.9, 14:00-15:00, 201N-807
+### Sprint 3: 27.8, 3.9, 10.9, 14:00-15:00, 201N-807
     * Attendees
         * Charlie, Alexander, William, Gen, Dong, Yannick, Kunal, Josh, Huizhou
     * Scrum master
@@ -40,6 +40,8 @@
 discussion: ideas map circle issues, clarification on concept. 
 need concrete example for demo and testing
 amplification / signal cues -> options for keywords
+
+-Video chat 10.9:
 
 - project view
 	preview of project
