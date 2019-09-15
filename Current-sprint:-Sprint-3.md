@@ -79,8 +79,8 @@
 
 **Huizhou Zhan**
 
-*Firestore database access component
-*sharing project
+* Firestore database access component
+* sharing project
 
 **Josh Rosairo**
 
