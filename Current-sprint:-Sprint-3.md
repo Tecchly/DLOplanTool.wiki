@@ -79,7 +79,8 @@
 
 **Huizhou Zhan**
 
-**Firestore database access component**
+*Firestore database access component
+*sharing project
 
 **Josh Rosairo**
 
