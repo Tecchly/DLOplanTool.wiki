@@ -2,7 +2,7 @@
 
 **Attendees**
 
-* 
+* Kunal, Dong, Huizhou, Josh, William, Alexander, Charlie, Yannick, Gen
 
 **Scrum master**
 
@@ -10,11 +10,13 @@
 
 **Planning**
 
-* Sprint goal: 
+* Sprint goal: Prepare prototype + documentation for Friday
 * x
 
 **Review**
 
+* Demo current work to PO
+* Discussion on current work done 
 
 **Retrospective**
 
@@ -43,4 +45,3 @@
 **Kunal Bhatia**
 
 **William Ning**
-
