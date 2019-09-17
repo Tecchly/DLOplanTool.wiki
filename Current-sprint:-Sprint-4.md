@@ -6,7 +6,8 @@
 
 **Scrum master**
 
-* new person
+* Gen
+* Alexander
 
 **Planning**
 
