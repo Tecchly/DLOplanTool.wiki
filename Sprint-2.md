@@ -33,7 +33,7 @@
 
 **Changes made on previous retrospective**
 
-* N/A
+* Broadcast meeting time & place on slack so people are informed
 
 ### Contributions
 
