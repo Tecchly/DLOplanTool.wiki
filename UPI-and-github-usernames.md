@@ -3,7 +3,7 @@
 | -------------     |:---------:| ------------:|
 | Yannick Ring      | yrin453   | yrin453      |
 | Alexander Maehl   | amae825   | hybrio       |
-| Dong He           | dhe007    | x |
+| Dong He           | dhe007    | dhe007 |
 | Gen Li            | gli030    | x |
 | Huizhou Zhan      | hzha504   | joe-zhan     |
 | Josh Rosairo      | jtha772   | josh-rosairo |
