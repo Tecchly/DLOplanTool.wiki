@@ -9,18 +9,18 @@
 
 **Scrum master**
 
-* Alexander
+* Alexander, Yannick, Gen
 
 **Planning**
 
 * Sprint goal: Project creation done, feedback done
 * New tickets added as sprint is longer due to holidays
+* Discussions on details of project view, mind map preview pages
 
 **Review**
 
 * Breaking down of larger tickets so that more individual tickets exist
 * Testing structure to be added
-
 
 **Retrospective**
 
@@ -40,28 +40,13 @@
 
 
 
-**Unsorted notes:**
 
-- set goals for next deliverable
-- PO feedback on wireframes / demo: 
-  * discussion: ideas map circle issues, clarification on concept. 
-  * need concrete example for demo and testing
-  * amplification / signal cues -> options for keywords
-
-**Video chat 10.9:**
-
-- project view 
-- preview of project
-- Mindmap block
-- Database cleaning / test setup
-- Tickets / user stories
 
 
 ### Contributions
 **Yannick**
 
 * Home screen
-
 * Wiki notes
 
 **Alexander**
