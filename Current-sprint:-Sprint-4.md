@@ -19,6 +19,10 @@
 * Discussion on current work done 
 
 **Retrospective**
+* **Start:**
+* **Stop:**
+* **Continue:**
+  * Online meetings to assign tickets, clarification
 
 **Changes made on previous retrospective**
 
