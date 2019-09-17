@@ -9,8 +9,8 @@
 
 **Scrum masters**
 
-* Alexander
 * Yannick
+* Alexander
 
 **Planning**
 
