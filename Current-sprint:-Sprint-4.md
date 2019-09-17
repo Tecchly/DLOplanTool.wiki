@@ -4,7 +4,7 @@
 
 * Kunal, Dong, Huizhou, Josh, William, Alexander, Charlie, Yannick, Gen
 
-**Scrum master**
+**Scrum masters**
 
 * Gen
 * Alexander
