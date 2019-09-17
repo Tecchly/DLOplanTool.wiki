@@ -52,7 +52,9 @@
 
 * Alexander
 
-  * x
+  * user Details Fields (DLO-38)
+  * Header component fixes (DLO-46)
+
 
 * Charlie
 
