@@ -31,22 +31,38 @@
 * Defined sprint ceremonies done in separate, online meeting
 
 ### Contributions
-**Yannick**
+* Yannick
 
-* Wiki documentation
+  * Wiki documentation
 
-**Alexander**
+* Alexander
 
-**Charlie**
+  * x
 
-**Dong He**
+* Charlie
 
-**Gen Li**
+  * x
 
-**Huizhou Zhan**
+* Dong He
 
-**Josh Rosairo**
+  * x
 
-**Kunal Bhatia**
+* Gen Li
 
-**William Ning**
+  * x
+
+* Huizhou Zhan
+
+  * x
+
+* Josh Rosairo
+
+  * x
+
+* Kunal Bhatia
+
+  * x
+
+* William Ning
+
+  * x
