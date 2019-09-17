@@ -1,25 +1,29 @@
 ### Sprint 1: 14.8, 14:00-15:00, 201N-807
 
 **Attendees**
+
 * Charlie, Alexander, William, Gen, Dong, Huizhou, Yannick, Kunal
 
 **Scrum master**
-    * Alexander
+
+* Alexander
+
 **Planning**
-    * Sprint goal: Project plan deliverable
-    * x
+
+* Sprint goal: Project plan deliverable
+* x
 
 **Review**
-    * N/A
+
+* N/A
 
 **Retrospective**
 
-    * N/A
+* N/A
 
 **Changes made on previous retrospective**
-    * N/A
 
-
+* N/A
 
 
 ### Contributions
