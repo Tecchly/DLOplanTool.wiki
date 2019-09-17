@@ -4,9 +4,10 @@
 
 * Alexander, Huizhou, Dong, William, Yannick, Charlie
 
-**Scrum master**
+**Scrum masters**
 
 * Charlie
+* Alexander
 
 **Planning**
 
