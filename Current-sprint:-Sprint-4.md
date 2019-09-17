@@ -11,7 +11,7 @@
 **Planning**
 
 * Sprint goal: Prepare prototype + documentation for Friday
-* x
+* Discussion on sprint & product backlog items
 
 **Review**
 
@@ -20,17 +20,15 @@
 
 **Retrospective**
 
-
 **Changes made on previous retrospective**
 
 
 ### Contributions
 **Yannick**
 
-* Wiki notes
+* Wiki documentation
 
 **Alexander**
-
 
 **Charlie**
 
