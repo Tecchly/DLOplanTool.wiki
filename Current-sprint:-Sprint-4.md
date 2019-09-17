@@ -23,6 +23,7 @@
 **Retrospective**
 * **Start:**
 * **Stop:**
+  * Discussions go off on tangents
 * **Continue:**
   * Online meetings to assign tickets, clarification
 
