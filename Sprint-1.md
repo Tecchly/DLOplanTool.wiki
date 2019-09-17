@@ -11,7 +11,8 @@
 **Planning**
 
 * Sprint goal: Project plan deliverable
-* x
+* Discuss items to do for project plan
+* Assignment of tickets
 
 **Review**
 
