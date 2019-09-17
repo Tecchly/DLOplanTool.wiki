@@ -6,12 +6,12 @@
 
 **Scrum master**
 
-* x
+* Charlie
 
 **Planning**
 
 * Sprint goal: Design documents deliverable, wireframes approved by PO
-* x
+* Discussion of tickets essential for design documents
 
 **Review**
 
