@@ -52,8 +52,8 @@
 
 * Alexander
 
-  * user Details Fields (DLO-38)
-  * Header component fixes (DLO-46)
+  * User Details Fields (DLO-38)
+  * Header Component fixes (DLO-46)
 
 
 * Charlie
