@@ -12,6 +12,8 @@
 
 * Sprint goal: Prepare prototype + documentation for Friday
 * Discussion on sprint & product backlog items
+* Bugfixes for prototype
+* Breaking down of tickets
 
 **Review**
 
@@ -25,7 +27,7 @@
   * Online meetings to assign tickets, clarification
 
 **Changes made on previous retrospective**
-
+* Defined sprint ceremonies done in separate, online meeting
 
 ### Contributions
 **Yannick**
