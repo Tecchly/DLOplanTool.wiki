@@ -7,9 +7,10 @@
 
 * Charlie, Alexander, William, Gen, Dong, Yannick, Kunal, Josh, Huizhou
 
-**Scrum master**
+**Scrum masters**
 
-* Alexander, Yannick, Gen
+* Alexander
+* Yannick
 
 **Planning**
 
