@@ -44,38 +44,42 @@
 
 
 ### Contributions
-**Yannick**
+* Yannick
 
-* Home screen
-* Wiki notes
+  * Home screen
+  * Wiki notes
 
-**Alexander**
+* Alexander
 
-* 
+  * x
 
-**Charlie**
+* Charlie
 
-* Recent projects display
-* all projects display
+  * Recent projects display
+  * all projects display
 
-**Dong He**
+* Dong He
 
-* Firestore database access component(Assistant Huizhou Zhan)
-* sharing project Notification
+  * Firestore database access component(Assistant Huizhou Zhan)
+  * sharing project Notification
 
-**Gen Li**
+* Gen Li
 
-* Firestore module test development
+  * Firestore module test development
 
-**Huizhou Zhan**
+* Huizhou Zhan
 
-* Firestore database access component
-* sharing project
+  * Firestore database access component
+  * sharing project
 
-**Josh Rosairo**
+* Josh Rosairo
 
-**Kunal Bhatia**
+  * x
 
-**William Ning**
+* Kunal Bhatia
 
-* Implementation of New Project Screen
+  * x
+
+* William Ning
+
+  * Implementation of New Project Screen
