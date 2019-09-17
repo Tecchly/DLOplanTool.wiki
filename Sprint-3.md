@@ -77,7 +77,7 @@
 
 * Josh Rosairo
 
-  * Message popup for New Project screen & support for other input screens (DLO 31)
+  * Message popup system for New Project screen & app form fields (DLO 31)
 
 * Kunal Bhatia
 
