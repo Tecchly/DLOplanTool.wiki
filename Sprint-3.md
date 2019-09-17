@@ -65,6 +65,8 @@
 
 **Gen Li**
 
+* Firestore module test development
+
 **Huizhou Zhan**
 
 * Firestore database access component
