@@ -37,6 +37,7 @@
 * Dong He
     * Trello product backlog contribution
 * Gen Li
+    * Diagram annotation
 * Huizhou Zhan
     * Trello product backlog contribution
 * Josh Rosairo
