@@ -60,6 +60,9 @@
 
 **Dong He**
 
+* Firestore database access component(Assistant Huizhou Zhan)
+* sharing project Notification
+
 **Gen Li**
 
 **Huizhou Zhan**
