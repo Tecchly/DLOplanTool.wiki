@@ -77,7 +77,7 @@
 
 * Josh Rosairo
 
-  * x
+  * Message popup for New Project screen & support for other input screens (DLO 31)
 
 * Kunal Bhatia
 
