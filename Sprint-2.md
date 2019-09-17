@@ -47,6 +47,7 @@
 * Dong He
 	* Collect activity diagrams and make sildes
 * Gen Li
+        * Firestore module test development
 * Huizhou Zhan
 	* Activity Diagrams for main flow, creating new project, personalization
 * Josh Rosairo
