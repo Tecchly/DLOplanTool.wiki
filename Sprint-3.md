@@ -60,6 +60,8 @@
 
   * Recent projects display
   * all projects display
+  * Amplification Screen
+  * Amplification Keyword extraction
 
 * Dong He
 
