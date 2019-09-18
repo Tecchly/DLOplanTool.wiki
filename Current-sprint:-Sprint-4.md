@@ -35,6 +35,7 @@
 * Yannick
 
   * Wiki documentation
+  * Feedback [DLO-30]
 
 * Alexander
 
