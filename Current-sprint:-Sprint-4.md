@@ -34,7 +34,7 @@
 ### Contributions
 * Yannick
 
-  * Wiki documentation
+  * Wiki documentation [DLO-49]
   * Feedback [DLO-30]
 
 * Alexander
