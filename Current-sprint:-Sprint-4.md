@@ -56,7 +56,7 @@
 
 * Huizhou Zhan
 
-  * x
+  * sharing project and notice message box popup (DLO-13)
 
 * Josh Rosairo
 
