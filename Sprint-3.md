@@ -75,7 +75,7 @@
 * Huizhou Zhan
 
   * Firestore database access component
-  * sharing project
+  * sharing project popup
 
 * Josh Rosairo
 
