@@ -23,6 +23,7 @@
 
 **Retrospective**
 * **Start:**
+  * Stricter time boxing of scrum ceremonies
 * **Stop:**
   * Discussions go off on tangents
 * **Continue:**
