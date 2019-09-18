@@ -48,7 +48,7 @@
 * Yannick
 
   * Home screen
-  * Wiki notes
+  * Wiki notes (DLO-49)
 
 * Alexander
 
