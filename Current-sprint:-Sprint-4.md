@@ -18,7 +18,7 @@
 
 **Review**
 
-* Demo current work to PO
+* Demo current work to PO 
 * Discussion on current work done 
 
 **Retrospective**
@@ -45,7 +45,7 @@
 
 * Charlie
 
-  * Design and creation of intermediate screen when opening a project
+  * Design and creation of intermediate screen when opening a project (DLO-43)
 
 * Dong He
 
