@@ -43,5 +43,7 @@
 * Josh Rosairo
     * Project Plan sprint backlog contribution
 * Kunal Bhatia
+    * Project Plan contribution
+    * Trello board contribution
 * William Ning
     * Project Plan contribution and Github Repo Setup
