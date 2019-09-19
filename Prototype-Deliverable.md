@@ -6,10 +6,10 @@ Currently 25 user stories have been completed with the majority of acceptance te
 
 ## Estimated Velocity vs Actual Velocity
 Due to the relative business of the teams schedules, the actual velocity has been somewhat slower than planned. The system used to quantify user stories was based on T-shirt sizes. 
-* XS: estimated time less than 30 minutes
-* S: estimated time less than 1 hour
-* M: estimated time of less than 3 hours
-* L: estimated time of less than 6 hours
-* XL: estimated time of less than 12 hours
+* XS: estimated time around 30 minutes 
+* S: estimated time around 1 hour
+* M: estimated time of around 3 hours
+* L: estimated time of around 6 hours
+* XL: estimated time of around 12 hours
 
 Our actual velocity was an average of 2-3 large user story equivalents completed per sprint. However, throughout the development of the project, this velocity figure varied from as low as 1 large user story equivalent to as high as 5 depending on conditions such as schedules and blockages. 
