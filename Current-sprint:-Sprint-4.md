@@ -49,7 +49,7 @@
 
 * Dong He
 
-  * sharing project and notice message box popup (DLO-13)(work with Huizhou Zhan)
+  * Sharing project and notice message box popup (DLO-13)(Pair programmed with Huizhou Zhan)
 
 * Gen Li
 
@@ -57,7 +57,7 @@
 
 * Huizhou Zhan
 
-  * sharing project and notice message box popup (DLO-13)
+  * Sharing project and notice message box popup (DLO-13)
 
 * Josh Rosairo
   
