@@ -68,4 +68,5 @@
 
 * William Ning
 
-  * More work on mapping screen and saving and loading mappings to DB
+  * More work on mapping screen (DLO-20)
+  * Saving and loading mappings to DB (DLO-37)
