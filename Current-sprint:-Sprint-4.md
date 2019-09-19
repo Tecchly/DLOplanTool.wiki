@@ -48,7 +48,7 @@
 
 * Dong He
 
-  * x
+  * sharing project and notice message box popup (DLO-13)(work with Huizhou Zhan)
 
 * Gen Li
 
