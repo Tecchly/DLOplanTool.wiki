@@ -83,7 +83,7 @@
 
 * Kunal Bhatia
 
-  * x
+  * Implementation of Mapping screen
 
 * William Ning
 
