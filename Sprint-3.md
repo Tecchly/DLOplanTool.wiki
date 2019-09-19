@@ -47,7 +47,7 @@
 ### Contributions
 * Yannick
 
-  * Home screen
+  * Home screen (DLO-16)
   * Wiki notes (DLO-49)
 
 * Alexander
