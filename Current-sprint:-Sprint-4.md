@@ -60,8 +60,9 @@
   * sharing project and notice message box popup (DLO-13)
 
 * Josh Rosairo
-
-  * x
+  
+  * Project Overview (DLO-43)
+  * project creation saving (frontend) (DLO-31)
 
 * Kunal Bhatia
 
