@@ -40,11 +40,12 @@
 
 * Alexander
 
-  * x
+  * Saving and Loading of mappings to DB (DLO-37)
+  * Saving and Loading of amplification screen (DLO-42)
 
 * Charlie
 
-  * x
+  * Design and creation of intermediate screen when opening a project
 
 * Dong He
 
