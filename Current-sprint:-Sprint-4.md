@@ -64,8 +64,8 @@
 
 * Kunal Bhatia
 
-  * x
+  * Medium selector to restrict modes
 
 * William Ning
 
-  * x
+  * More work on mapping screen and saving and loading mappings to DB
