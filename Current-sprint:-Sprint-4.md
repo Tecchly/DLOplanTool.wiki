@@ -61,7 +61,7 @@
 
 * Josh Rosairo
   
-  * Project Overview (DLO-43)
+  * Project Overview (DLO-43) to-do
   * project creation saving (frontend) (DLO-31)
 
 * Kunal Bhatia
