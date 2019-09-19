@@ -1,4 +1,4 @@
-** Note: this sprint is 3 weeks long and occurred over the holidays. Weekly meetings with PO continued as normal. 
+**Note: this sprint is 3 weeks long and occurred over the holidays. Weekly meetings with PO continued as normal.**
 
 
 ### Sprint 3: 27.8, 3.9, 10.9, 14:00-15:00, 201N-807
