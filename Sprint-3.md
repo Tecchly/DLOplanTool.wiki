@@ -58,15 +58,15 @@
 
 * Charlie
 
-  * Recent projects display
-  * all projects display
-  * Amplification Screen
-  * Amplification Keyword extraction
+  * Recent projects display (DLO-28)
+  * All projects display (DLO-16)
+  * Amplification Screen (DLO-42) 
+  * Amplification Keyword extraction (DLO-42)
 
 * Dong He
 
-  * Firestore database access component(Assistant Huizhou Zhan)
-  * sharing project Notification
+  * Firestore database access component(Assistant Huizhou Zhan) (DLO-13)
+  * Sharing project Notification (DLO-13)
 
 * Gen Li
 
@@ -74,8 +74,8 @@
 
 * Huizhou Zhan
 
-  * Firestore database access component
-  * sharing project popup
+  * Firestore database access component (DLO-18)
+  * Sharing project popup (DLO-13)
 
 * Josh Rosairo
 
@@ -83,9 +83,9 @@
 
 * Kunal Bhatia
 
-  * Implementation of Mapping screen
+  * Implementation of Mapping screen (DLO-20) 
 
 * William Ning
 
-  * Implementation of New Project Screen
-  * Implementation of mapping screen
+  * Implementation of New Project Screen (DLO-31)
+  * Implementation of mapping screen (DLO-20)
