@@ -64,7 +64,7 @@
 
 * Kunal Bhatia
 
-  * Medium selector to restrict modes
+  * Medium selector to restrict modes in mapping screen (DLO-20)
 
 * William Ning
 
