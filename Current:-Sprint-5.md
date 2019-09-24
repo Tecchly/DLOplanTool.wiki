@@ -2,7 +2,7 @@
 
 **Attendees**
 
-* Huizhou, William, Alexander, Charlie, Yannick, Gen
+* Huizhou, William, Alexander, Charlie, Yannick
 
 **Scrum masters**
 
@@ -10,7 +10,7 @@
 
 **Planning**
 
-* x
+* Select items most important for final submission
 
 **Review**
 
