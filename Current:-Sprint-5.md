@@ -4,32 +4,34 @@ Note: this sprint went over systems week, which some members of the team did not
 
 **Attendees**
 
-* Huizhou, William, Alexander, Charlie, Yannick, Dong
+* Huizhou, William, Alexander, Charlie, Yannick, Dong, Gen
 
 **Scrum masters**
 
-* x
+* **XXX**
 
 **Planning**
 
-* Sprint goal: polish current work to a presentable standard
-* Select items most important for final submission
+* Sprint goal: polish current work to a presentable standard, start work on most important tickets 
 * Discussion database structures for sharing
 
 **Review**
 
-* x
+* Prototype presentation workflow
+* Discuss items most important for final submission
 
 **Retrospective**
 * **Start:**
-  * x
+  * Updating current work done on slack
 * **Stop:**
   * x
 * **Continue:**
-  * x
+  * Keeping in line with 
+  * Good discussion on clarifying design ideas
 
 **Changes made on previous retrospective**
-* x
+* Ceremonies now strictly time boxed
+* Discussions focused on the work at hand
 
 ### Contributions
 * Yannick
