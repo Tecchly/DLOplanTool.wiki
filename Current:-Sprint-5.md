@@ -1,4 +1,4 @@
-Note: this sprint went over systems week, which some members of the team did not take part in. 
+Note: this sprint was 2 weeks long and went over systems week, which some members of the team did not take part in. 
 
 ### Sprint 5: 24.9 14:00-15:00, 201N-807
 
