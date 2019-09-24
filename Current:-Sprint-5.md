@@ -1,8 +1,10 @@
+Note: this sprint went over systems week, which some members of the team did not take part in. 
+
 ### Sprint 5: 24.9 14:00-15:00, 201N-807
 
 **Attendees**
 
-* Huizhou, William, Alexander, Charlie, Yannick
+* Huizhou, William, Alexander, Charlie, Yannick, Dong
 
 **Scrum masters**
 
@@ -10,7 +12,9 @@
 
 **Planning**
 
+* Sprint goal: polish current work to a presentable standard
 * Select items most important for final submission
+* Discussion database structures for sharing
 
 **Review**
 
