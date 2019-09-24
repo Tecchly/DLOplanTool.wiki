@@ -6,7 +6,7 @@ Note: this sprint was 2 weeks long and went over systems week, which some member
 
 * Huizhou, William, Alexander, Charlie, Yannick, Dong, Gen
 
-**Scrum masters**
+**Scrum master**
 
 * **XXX**
 
@@ -24,6 +24,7 @@ Note: this sprint was 2 weeks long and went over systems week, which some member
 **Retrospective**
 * **Start:**
   * Updating current work done on slack so that all others know about currently active work
+  * More communication on slack
 * **Stop:**
   * Lack of communication at critical times (before deliverable)
 * **Continue:**
