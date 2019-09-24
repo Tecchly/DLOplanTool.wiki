@@ -14,6 +14,7 @@ Note: this sprint was 2 weeks long and went over systems week, which some member
 
 * Sprint goal: polish current work to a presentable standard, start work on most important tickets 
 * Discussion database structures for sharing
+* Discussion of scope of remaining project
 
 **Review**
 
@@ -24,7 +25,7 @@ Note: this sprint was 2 weeks long and went over systems week, which some member
 * **Start:**
   * Updating current work done on slack
 * **Stop:**
-  * x
+  * Lack of communication at the wrong times
 * **Continue:**
   * Keeping in line with 
   * Good discussion on clarifying design ideas
