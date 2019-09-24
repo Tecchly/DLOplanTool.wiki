@@ -23,11 +23,11 @@ Note: this sprint was 2 weeks long and went over systems week, which some member
 
 **Retrospective**
 * **Start:**
-  * Updating current work done on slack
+  * Updating current work done on slack so that all others know about currently active work
 * **Stop:**
-  * Lack of communication at the wrong times
+  * Lack of communication at critical times (before deliverable)
 * **Continue:**
-  * Keeping in line with 
+  * Good estimating of tickets leading to a manageable workload in sprint backlogs
   * Good discussion on clarifying design ideas
 
 **Changes made on previous retrospective**
