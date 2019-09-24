@@ -6,7 +6,6 @@
 
 **Scrum masters**
 
-* Gen
 * Alexander
 
 **Planning**
