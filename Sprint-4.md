@@ -7,6 +7,7 @@
 **Scrum masters**
 
 * Alexander
+* Charlie 
 
 **Planning**
 
