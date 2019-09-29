@@ -8,7 +8,7 @@ Note: this sprint was 2 weeks long and went over systems week, which some member
 
 **Scrum master**
 
-* **XXX**
+* Huizhou
 
 **Planning**
 
