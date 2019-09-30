@@ -58,8 +58,11 @@ Note: this sprint was 2 weeks long and went over systems week, which some member
 
 * Huizhou Zhan
 
-  * x
-
+  * tutorial (DLO-11)
+  * shared projects screen (DLO-61)
+  * notification popup problem fix (DLO-57)
+  * latest feedback, pair programming with Dong and Yannick (DLO-30)
+  * npm run build error fix (DLO-67)
 * Josh Rosairo
   
   * x
