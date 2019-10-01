@@ -75,4 +75,4 @@ Note: this sprint was 2 weeks long and went over systems week, which some member
 
 * William Ning
 
-  * x
+  * Commendation system for feedback DLO-57
