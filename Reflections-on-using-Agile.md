@@ -1,4 +1,4 @@
-### Agile/lean practices used
+### Agile/lean practices used & adaptation
 
 * **Sprint and release planning** was done in weekly meetings (1 week sprints). Release planning was used to estimate and set the sprint goal. 
 
@@ -17,11 +17,6 @@
 * **Sprint retrospectives** were conducted during every sprint meeting to ensure we adapted our process continuously. 
 
 * A **definition of “DONE”** was agreed upon so that the team and PO were able to classify tasks as complete. 
-
-
-### How were these practices adapted?
-
-x
 
 
 ### How did the practices evolve?
