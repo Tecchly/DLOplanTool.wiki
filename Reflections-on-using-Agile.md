@@ -19,19 +19,27 @@
 * A **definition of “DONE”** was agreed upon so that the team and PO were able to classify tasks as complete. 
 
 
-
 ### How were these practices adapted?
+
+x
 
 
 ### How did the practices evolve?
 
 
+The initial weekly meetings did not have defined ceremonies or were timeboxed. Because of this, getting started with scrum and agile was slow and team members weren’t sure on what to do. Self-assignment was initially done in a limited manner and done regularly as the project went along. Barriers at the start included being used to traditional project management practises, uncertainty of joining an already assigned ticket and unfamiliarity with existing code. The issues described above were brought up in the retrospectives and then paid special attention to by the current scrum master so that they could be reduced. 
+
+
 ### What worked
+
+Sprint meetings when timeboxed properly helped drive the project along and sorted out any uncertainty or blocks that were being faced. The online meetings with the team helped with self-assignments of the tickets in the sprint backlogs and allowed further discussion of self-organising teams should multiple members be assigned to one ticket. Backlog refinement was done half way through the project and guided us prioritising valuable tickets and scoping such tickets appropriately. 
 
 
 ### What improvements could be made 
-and how
+
+To improve our agile process, we would need additional meetings without the PO to discuss the more technical aspects of the project. This was done with online meetings with the team but in face-to-face meetings we would be able to discuss and accomplish more. In addition to PO-less meetings, dedicated meetings with PO would show improvements as we could discuss items that needed the PO’s input and address current or planned implementations of features and how they would fit into the whole picture. A real backlog refinement meeting where the scope and direction of the project were thoroughly discussed would also be useful as the one backlog refinement meeting was effective for the current and next spring but lacking in direction beyond those sprints. 
 
 
 ### Other reflections
 
+x
