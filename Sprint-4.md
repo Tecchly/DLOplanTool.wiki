@@ -45,7 +45,7 @@
 
 * Charlie
 
-  * Design and creation of intermediate screen when opening a project (DLO-43)
+  * Design and creation of intermediate screen when opening a project [(DLO-43)](https://github.com/Tecchly/DLOplanTool/pull/24)
   * Project Sharing form fill for recipient suggestions and imbedding into project view [(DLO-56)](https://github.com/Tecchly/DLOplanTool/pull/28)
 
 
