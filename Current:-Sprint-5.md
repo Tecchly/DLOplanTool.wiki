@@ -41,6 +41,7 @@ Note: this sprint was 2 weeks long and went over systems week, which some member
 
   * Latest feedback, pair programming with Dong and Huizhou (DLO-30)
   * Wiki notes
+  * Reflections on using agile
 
 * Alexander
 
