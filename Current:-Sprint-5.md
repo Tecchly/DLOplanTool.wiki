@@ -48,7 +48,10 @@ Note: this sprint was 2 weeks long and went over systems week, which some member
 
 * Charlie
 
-  * x
+  * project sharing UI fixes and recipient suggestion drop down ([DLO-68](https://github.com/Tecchly/DLOplanTool/pull/38))
+  * Amplification selection limiting ([DLO-60](https://github.com/Tecchly/DLOplanTool/pull/33))
+  * adding push notifications for when projects are shared with user ([DLO-66](https://github.com/Tecchly/DLOplanTool/pull/34))
+  * adding custom look and feel for users to change global colour scheme ([DLO-50](https://github.com/Tecchly/DLOplanTool/pull/30))
 
 * Dong He
 
