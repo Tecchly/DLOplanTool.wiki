@@ -80,3 +80,4 @@ Note: this sprint was 2 weeks long and went over systems week, which some member
 * William Ning
 
   * Commendation system for feedback DLO-57
+  * Notification popup problem fix (DLO-57)
