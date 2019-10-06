@@ -18,6 +18,10 @@
 
 * A **definition of “DONE”** was agreed upon so that the team and PO were able to classify tasks as complete. 
 
+* User stories -> INVEST
+
+* Product & sprint backlog -> DEEP
+
 
 ### How did the practices evolve?
 
