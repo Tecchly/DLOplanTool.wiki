@@ -12,7 +12,7 @@
 
 * A rotating **scrum master** was used each sprint (or week when the sprint was longer) in conjunction with one main scrum master as backup. This ensured consistency and allowed everyone to get experience in the scrum master role.
 
-* The sprint review was held during the weekly meeting. Work done during the previous sprint was discussed with the PO, mostly in the form of demos. 
+* The **sprint review** was held during the weekly meeting. Work done during the previous sprint was discussed with the PO, mostly in the form of demos. 
 
 * **Sprint retrospectives** were conducted during every sprint meeting to ensure we adapted our process continuously. 
 
