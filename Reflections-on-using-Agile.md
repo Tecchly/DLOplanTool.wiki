@@ -18,9 +18,9 @@
 
 * A **definition of “DONE”** was agreed upon so that the team and PO were able to classify tasks as complete. 
 
-* User stories -> INVEST
+* **User stories** were done during the first two sprints and created according to points in INVEST. Each item ideally had these points associated to it and generally the less important items were missing some. 
 
-* Product & sprint backlog -> DEEP
+* We put these user stories into a **product backlog** and selected appropriate items for each **sprint backlog**. The product backlog was made DEEP for the items likely to be included in the final version and less important items lacking in DEEP features. 
 
 
 ### How did the practices evolve?
