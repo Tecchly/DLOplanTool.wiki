@@ -32,6 +32,9 @@
 **Changes made on previous retrospective**
 * Defined sprint ceremonies done in separate, online meeting
 
+**Sprint Velocity**
+ * 20 Hour Equivalents completed in this week 
+
 ### Contributions
 * Yannick
 
