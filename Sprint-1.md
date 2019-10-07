@@ -26,6 +26,8 @@
 
 * N/A
 
+**Velocity**
+12 hour equivalents  
 
 ### Contributions
 * Yannick
