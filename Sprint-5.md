@@ -72,7 +72,7 @@ Note: this sprint was 2 weeks long and went over systems week, which some member
 
 * Josh Rosairo
   
-  * x
+  * adding archiving file support for Teacher Access, changing project screen accordingly (DLO-41)
 
 * Kunal Bhatia
 
