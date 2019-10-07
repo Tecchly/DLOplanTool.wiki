@@ -27,7 +27,7 @@
 * N/A
 
 **Velocity**
-* 12 hour equivalents  
+* 12 hour equivalents completed in this sprint
 
 ### Contributions
 * Yannick
