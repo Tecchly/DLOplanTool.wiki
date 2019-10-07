@@ -37,7 +37,7 @@ Note: this sprint was 2 weeks long and went over systems week, which some member
 * Discussions focused on the work at hand
 
 **Sprint Velocity**
-* 15 Hour equivalents completed this week
+* 15 Hour equivalents completed this sprint
 
 ### Contributions
 * Yannick
