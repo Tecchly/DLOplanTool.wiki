@@ -4,7 +4,7 @@ Note: this sprint was 2 weeks long and went over systems week, which some member
 
 **Attendees**
 
-* Huizhou, William, Alexander, Charlie, Yannick, Dong, Gen
+* Huizhou, William, Alexander, Charlie, Yannick, Dong, Gen, Josh
 
 **Scrum master**
 
