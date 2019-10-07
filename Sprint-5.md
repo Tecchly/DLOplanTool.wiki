@@ -36,6 +36,9 @@ Note: this sprint was 2 weeks long and went over systems week, which some member
 * Ceremonies now strictly time boxed
 * Discussions focused on the work at hand
 
+**Sprint Velocity**
+* 15 Hour equivalents completed this week
+
 ### Contributions
 * Yannick
 
