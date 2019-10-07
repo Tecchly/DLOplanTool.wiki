@@ -1,6 +1,6 @@
 ### Agile/lean practices used & adaptation
 
-* **Sprint and release planning** was done in weekly meetings (1 week sprints). Release planning was used to estimate and set the sprint goal. [Burn down charts](https://docs.google.com/spreadsheets/d/1yT44I23wdmBp1MJvH3sBgSqpw81fq-aulBZzvtEcN88/edit#gid=0) were use to give an estimate on teams progression and velocity during sprints. 
+* **Sprint and release planning** was done in weekly meetings (1 week sprints). Release planning was used to estimate and set the sprint goal. 
 
 * **Standup meetings** were held at the beginning of the weekly meeting with the PO. When this wasn’t performed as thorough as needed, a chatroom meeting later that evening was held without the PO. Slack was used for regular communication, to stay updated on progress and potential roadblocks. 
 
@@ -21,6 +21,8 @@
 * **User stories** were done during the first two sprints and created according to points in INVEST. Each item ideally had these points associated to it and generally the less important items were missing some. 
 
 * We put these user stories into a **product backlog** and selected appropriate items for each **sprint backlog**. The product backlog was made DEEP for the items likely to be included in the final version and less important items lacking in DEEP features. 
+
+* **[Burn down charts](https://docs.google.com/spreadsheets/d/1yT44I23wdmBp1MJvH3sBgSqpw81fq-aulBZzvtEcN88/edit#gid=0)** were use to give an estimate on teams progression and velocity during sprints. 
 
 
 ### How did the practices evolve?
