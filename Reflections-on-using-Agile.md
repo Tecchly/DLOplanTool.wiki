@@ -22,7 +22,7 @@
 
 * We put these user stories into a **product backlog** and selected appropriate items for each **sprint backlog**. The product backlog was made DEEP for the items likely to be included in the final version and less important items lacking in DEEP features. 
 
-* **[Burn down charts](https://docs.google.com/spreadsheets/d/1yT44I23wdmBp1MJvH3sBgSqpw81fq-aulBZzvtEcN88/edit#gid=0)** were use to give an estimate on teams progression and velocity during sprints. 
+* **[Burn down charts](https://docs.google.com/spreadsheets/d/1yT44I23wdmBp1MJvH3sBgSqpw81fq-aulBZzvtEcN88/edit#gid=0)** were use to give an estimate on teams progression and velocity during sprints.In using these charts, they gave us a information to more accurately plan sprints. 
 
 
 ### How did the practices evolve?
