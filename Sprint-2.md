@@ -36,6 +36,9 @@
 
 * Broadcast meeting time & place on slack so people are informed
 
+**Sprint Velocity**
+ * 16 Hour equivalents completed, 4 hour equivalent left incomplete in this sprint. 
+
 ### Contributions
 
 * Yannick
