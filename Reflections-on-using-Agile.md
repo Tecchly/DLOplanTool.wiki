@@ -1,6 +1,6 @@
 ### Agile/lean practices used & adaptation
 
-* **Sprint and release planning** was done in weekly meetings (1 week sprints). Release planning was used to estimate and set the sprint goal. 
+* **Sprint and release planning** was done in weekly meetings (1 week sprints). Release planning was used to estimate and set the sprint goal. [Burn down charts](https://docs.google.com/spreadsheets/d/1yT44I23wdmBp1MJvH3sBgSqpw81fq-aulBZzvtEcN88/edit#gid=0) were use to give an estimate on teams progression and velocity during sprints. 
 
 * **Standup meetings** were held at the beginning of the weekly meeting with the PO. When this wasn’t performed as thorough as needed, a chatroom meeting later that evening was held without the PO. Slack was used for regular communication, to stay updated on progress and potential roadblocks. 
 
