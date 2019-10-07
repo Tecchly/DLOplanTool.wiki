@@ -40,7 +40,8 @@
 * More individual tickets added so aid independent working
 
 
-
+**Sprint Velocity**
+ *17.33 Hour equivalent per week in this sprint for a total of 52 hour equivalents over the 3 weeks
 
 
 
