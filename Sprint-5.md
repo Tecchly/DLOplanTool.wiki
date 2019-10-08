@@ -27,13 +27,13 @@ Note: this sprint was 2 weeks long and went over systems week, which some member
 
 **Retrospective**
 * **Start:**
-  * Updating current work done on slack so that all others know about currently active work
-  * More communication on slack
+  * Updating current work done on slack so that all others know about currently active work. Assignee: everyone, due date: 10.1
+  * More communication on slack. Assignee: everyone, due date: 10.1
 * **Stop:**
-  * Lack of communication at critical times (before deliverable)
+  * Lack of communication at critical times (before deliverable). Assignee: everyone, due date: 10.1
 * **Continue:**
-  * Good estimating of tickets leading to a manageable workload in sprint backlogs
-  * Good discussion on clarifying design ideas
+  * Good estimating of tickets leading to a manageable workload in sprint backlogs. Assignee: everyone, due date: 10.1
+  * Good discussion on clarifying design ideas. Assignee: everyone, due date: 10.1
 
 **Changes made on previous retrospective**
 * Ceremonies now strictly time boxed
@@ -46,8 +46,8 @@ Note: this sprint was 2 weeks long and went over systems week, which some member
 * Yannick
 
   * Latest feedback, pair programming with Dong and Huizhou (DLO-30)
-  * Wiki notes
-  * Reflections on using agile
+  * Wiki notes (DLO-49)
+  * Reflections on using agile (DLO-70)
 
 * Alexander
 
