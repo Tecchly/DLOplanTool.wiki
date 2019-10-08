@@ -24,11 +24,11 @@
 
 **Retrospective**
 * **Start:**
-  * Stricter time boxing of scrum ceremonies
+  * Stricter time boxing of scrum ceremonies. Assignee: everyone, due date: 24.9
 * **Stop:**
-  * Discussions go off on tangents
+  * Discussions go off on tangents. Assignee: everyone, due date: 24.9
 * **Continue:**
-  * Online meetings to assign tickets, clarification
+  * Online meetings to assign tickets, clarification. Assignee: everyone, due date: 24.9
 
 **Changes made on previous retrospective**
 * Defined sprint ceremonies done in separate, online meeting
