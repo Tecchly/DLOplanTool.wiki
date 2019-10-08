@@ -21,6 +21,7 @@ Note: this sprint was 2 weeks long and went over systems week, which some member
 * Prototype presentation workflow
 * Discuss items most important for final submission
 * Demo of feedback, tutorial
+* Tickets completed: 30, 36, 11, 65, 57, 68, 58, 66, 61
 
 **Retrospective**
 * **Start:**
