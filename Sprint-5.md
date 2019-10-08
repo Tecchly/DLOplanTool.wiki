@@ -22,7 +22,7 @@ Note: this sprint was 2 weeks long and went over systems week, which some member
 * Discuss items most important for final submission
 * Demo of feedback, tutorial
 * Tickets completed: 
-[DLO-30](https://github.com/Tecchly/DLOplanTool/pull/42), [DLO-36](), [DLO-11](https://github.com/Tecchly/DLOplanTool/pull/39), [DLO-65](), [DLO-57](https://github.com/Tecchly/DLOplanTool/pull/35), [DLO-68](https://github.com/Tecchly/DLOplanTool/pull/38), [DLO-58](https://github.com/Tecchly/DLOplanTool/pull/37), [DLO-66](https://github.com/Tecchly/DLOplanTool/pull/36), [DLO-61](https://github.com/Tecchly/DLOplanTool/pull/32), [DLO-41](https://github.com/Tecchly/DLOplanTool/pull/36), [DLO-61](https://github.com/Tecchly/DLOplanTool/pull/43)
+[DLO-30](https://github.com/Tecchly/DLOplanTool/pull/42), [DLO-36](), [DLO-11](https://github.com/Tecchly/DLOplanTool/pull/39), [DLO-65](), [DLO-57](https://github.com/Tecchly/DLOplanTool/pull/35), [DLO-68](https://github.com/Tecchly/DLOplanTool/pull/38), [DLO-58](https://github.com/Tecchly/DLOplanTool/pull/37), [DLO-66](https://github.com/Tecchly/DLOplanTool/pull/36), [DLO-61](https://github.com/Tecchly/DLOplanTool/pull/32), [DLO-41](https://github.com/Tecchly/DLOplanTool/pull/43)
 
 **Retrospective**
 * **Start:**
