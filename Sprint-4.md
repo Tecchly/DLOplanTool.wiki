@@ -20,7 +20,7 @@
 
 * Demo current work to PO 
 * Discussion on current work done 
-* Tickets completed: 56, 13, 46, 42, 37, 43, 23
+* Tickets completed: [DLO-56](https://github.com/Tecchly/DLOplanTool/pull/28), [DLO-13](https://github.com/Tecchly/DLOplanTool/pull/27), [DLO-46](https://github.com/Tecchly/DLOplanTool/pull/22), [DLO-42](https://github.com/Tecchly/DLOplanTool/pull/25), [DLO-37](), [DLO-43](https://github.com/Tecchly/DLOplanTool/pull/24), [DLO-23]()
 
 **Retrospective**
 * **Start:**
