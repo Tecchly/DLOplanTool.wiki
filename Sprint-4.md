@@ -20,6 +20,7 @@
 
 * Demo current work to PO 
 * Discussion on current work done 
+* Tickets completed: 56, 13, 46, 42, 37, 43, 23
 
 **Retrospective**
 * **Start:**
