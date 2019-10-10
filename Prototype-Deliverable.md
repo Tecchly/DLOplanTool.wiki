@@ -14,6 +14,4 @@ Due to the relative business of the teams schedules, the actual velocity has bee
 * L: estimated time of around 6 hours
 * XL: estimated time of around 12 hours
 
-Our actual velocity was an average of 2-3 large user story equivalents completed per sprint. However, throughout the development of the project, this velocity figure varied from as low as 1 large user story equivalent to as high as 5 depending on conditions such as schedules and blockages. 
-
-//@@TODO burndowns
+Our actual velocity was an average of 3-4 large user story equivalents completed per sprint. However, throughout the development of the project, this velocity figure varied from as low as 1 large user story equivalent to as high as 5 depending on conditions such as schedules and blockages. 
