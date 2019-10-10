@@ -4,5 +4,3 @@ This is the repository containing all code for the project DLOplanTool by team T
 
 Our customer, Naomi has worked extensively  with 1:1 initiatives (1 device per student), part of her research involves how the design and creation of DLOs can benefit student learning. 
 
-
-//@@TODO, more information about key user story points completed. 
