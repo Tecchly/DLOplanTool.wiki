@@ -25,6 +25,7 @@
 **Retrospective**
 * **Start:**
   * Stricter time boxing of scrum ceremonies. Assignee: everyone, due date: 24.9
+  * Continuous intergration with github actions so PO could check up on project. Assignee: Alex, due date 1 October
 * **Stop:**
   * Discussions go off on tangents. Assignee: everyone, due date: 24.9
 * **Continue:**
