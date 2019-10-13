@@ -62,7 +62,7 @@ Note: this sprint was 2 weeks long and went over systems week, which some member
 
 * Dong He
 
-  * x
+  * latest feedback, pair programming with Huizhou and Yannick (DLO-30)
 
 * Gen Li
 
@@ -74,7 +74,7 @@ Note: this sprint was 2 weeks long and went over systems week, which some member
   * shared projects screen (DLO-61)
   * notification popup problem fix (DLO-57)
   * latest feedback, pair programming with Dong and Yannick (DLO-30)
-  * npm run build error fix (DLO-67)
+  * npm run build error fix (DLO-63)
 
 * Josh Rosairo
   
@@ -86,5 +86,5 @@ Note: this sprint was 2 weeks long and went over systems week, which some member
 
 * William Ning
 
-  * Commendation system for feedback DLO-57
+  * Commendation system for feedback DLO-58, DLO-67
   * Notification popup problem fix (DLO-57)
