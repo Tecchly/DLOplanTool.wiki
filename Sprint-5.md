@@ -66,7 +66,7 @@ Note: this sprint was 2 weeks long and went over systems week, which some member
 
 * Gen Li
 
-  * x
+  * Nothing.
 
 * Huizhou Zhan
 
