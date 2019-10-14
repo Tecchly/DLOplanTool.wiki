@@ -51,7 +51,8 @@ Note: this sprint was 2 weeks long and went over systems week, which some member
 
 * Alexander
 
-  * x
+  * setup CI for building master & deploying to host (DLO-65)
+  * Intergrate Amplified Keywords into mapping Screen (DLO-69) (peer programmed with charlie)
 
 * Charlie
 
